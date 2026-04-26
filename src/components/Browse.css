@@ -1,0 +1,23 @@
+.content {
+  padding-top: 100px;
+  background: black;
+  min-height: 100vh;
+  color: white;
+}
+
+.movie-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.movie-card img {
+  width: 150px;
+  border-radius: 5px;
+}
+
+.movie-card p {
+  font-size: 14px;
+  margin-top: 5px;
+}

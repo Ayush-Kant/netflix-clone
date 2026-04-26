@@ -1,0 +1,54 @@
+.login-container {
+  height: 100vh;
+  background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/3b3a9b7b-6c5b-4d3e-8c1e-1d3fbb4c4d7e/8d3f9f55-6b5f-4c7d-b4c2-3d3c8f5f1a8c/IN-en-20240101-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 40px;
+  width: 300px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  color: red;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  margin: 10px 0;
+  padding: 10px;
+  background: #333;
+  border: none;
+  color: white;
+}
+
+.login-box button {
+  margin-top: 20px;
+  padding: 10px;
+  background: red;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.info-text {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #aaa;
+}

@@ -1,0 +1,58 @@
+
+body {
+  background: black;
+}
+.secondary-container {
+  background: black;
+  color: white;
+  padding: 50px 0;
+  margin-top:-140px;   /* clean fix */
+  position: relative;
+  z-index: 5;
+}
+
+.movie-list {
+  margin-bottom: 50px;
+}
+
+.movie-list h2 {
+  margin-left: 40px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.movie-row {
+  display: flex;
+  overflow-x: scroll;
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.movie-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.movie-card {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.movie-card img,
+.video-preview {
+  width: 220px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Hover zoom */
+.movie-card:hover {
+  transform: scale(1.2);
+  z-index: 50;
+}
+
+/* Smooth video */
+.video-preview {
+  pointer-events: none;
+}
